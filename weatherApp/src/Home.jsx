@@ -77,8 +77,8 @@ function App() {
                   <label htmlFor="city">Location</label>
                   <select id="city" value={city} onChange={(event) => setCity(event.target.value)}>
                     <option value="Kathmandu">Kathmandu</option>
-                    <option value="Pokhara">Pokhara</option>
                     <option value="Biratnagar">Biratnagar</option>
+                    <option value="Pokhara">Pokhara</option>
                     <option value="Lalitpur">Lalitpur</option>
                     <option value="Bhaktapur">Bhaktapur</option>
                   </select>

@@ -149,6 +149,111 @@
   backdrop-filter: blur(18px);
 }
 
+.about-card {
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.about-copy {
+  color: var(--weather-muted);
+  line-height: 1.7;
+}
+
+.about-stack {
+  display: grid;
+  gap: 12px;
+}
+
+.about-subheading {
+  margin: 0;
+  color: var(--weather-text);
+  font-size: 1.25rem;
+  letter-spacing: 0;
+}
+
+.contact-card {
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.contact-copy {
+  color: var(--weather-muted);
+  line-height: 1.7;
+}
+
+.contact-form {
+  display: grid;
+  gap: 16px;
+}
+
+.contact-field {
+  display: grid;
+  gap: 7px;
+  color: var(--weather-text);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.contact-field input,
+.contact-field textarea {
+  width: 100%;
+  border: 1px solid rgba(88, 127, 163, 0.22);
+  border-radius: 12px;
+  padding: 11px 13px;
+  background: rgba(255, 255, 255, 0.82);
+  color: var(--weather-text);
+  font: inherit;
+}
+
+.contact-field textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.contact-field input:focus-visible,
+.contact-field textarea:focus-visible {
+  outline: 3px solid rgba(47, 128, 237, 0.28);
+  outline-offset: 2px;
+}
+
+.dark .contact-field input,
+.dark .contact-field textarea {
+  border-color: rgba(190, 215, 238, 0.12);
+  background: rgba(14, 35, 54, 0.92);
+}
+
+.contact-note {
+  color: var(--weather-muted);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.contact-link {
+  color: var(--weather-blue);
+  font-weight: 700;
+}
+
+.about-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-features li {
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: rgba(224, 239, 250, 0.75);
+  color: var(--weather-text);
+  line-height: 1.5;
+}
+
+.dark .about-features li {
+  background: rgba(8, 26, 43, 0.58);
+}
+
 .dark .weather-card {
   border-color: rgba(185, 215, 240, 0.08);
   background: rgba(20, 43, 64, 0.82);
